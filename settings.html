@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Website settings | [School Name] Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<link rel="stylesheet" href="../assets/css/admin-tables.css">
+<link rel="stylesheet" href="../assets/css/admin-forms.css">
+</head>
+<body class="admin auth-loading" data-page="settings">
+<div class="gate" id="gate" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span><p>Checking your access...</p></div>
+<noscript><p style="padding:2rem;text-align:center">JavaScript is required for the admin area.</p></noscript>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Admin navigation">
+    <a class="brand" href="dashboard.html"><span class="logo"><i data-lucide="graduation-cap" aria-hidden="true"></i></span>[School Name]</a>
+    <div id="side-nav"></div>
+    <div class="side-foot"><a href="../index.html" target="_blank" rel="noopener">View public website &rarr;</a></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false"><i data-lucide="menu" aria-hidden="true"></i></button>
+      <h1>Website settings</h1>
+      <span class="spacer"></span>
+      <div class="profile">
+        <span class="avatar" id="profile-avatar" aria-hidden="true">A</span>
+        <div class="who"><b id="profile-name">Admin</b><span>Administrator</span></div>
+      </div>
+      <button class="btn btn-ghost btn-logout" type="button" data-logout aria-label="Log out"><i data-lucide="log-out" aria-hidden="true"></i><span>Log out</span></button>
+    </header>
+
+    <main class="content" id="main">
+      <div class="page-head"><h2>Website settings</h2><p>Change basic information about your school. Changes appear on the public website without editing any files.</p></div>
+      <div id="settings-host" aria-live="polite"></div>
+    </main>
+  </div>
+</div>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/admin/nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="../assets/js/supabase.js"></script>
+<script src="../assets/js/auth.js"></script>
+<script src="../assets/js/admin/common.js"></script>
+<script src="../assets/js/admin/crud.js"></script>
+<script src="../assets/js/admin/media.js"></script>
+<script src="../assets/js/admin/settings.js"></script>
+</body>
+</html>

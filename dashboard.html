@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dashboard | [School Name] Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin auth-loading" data-page="dashboard">
+<div class="gate" id="gate" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span><p>Checking your access...</p></div>
+<noscript><p style="padding:2rem;text-align:center">JavaScript is required for the admin area.</p></noscript>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Admin navigation">
+    <a class="brand" href="dashboard.html"><span class="logo"><i data-lucide="graduation-cap" aria-hidden="true"></i></span>[School Name]</a>
+    <div id="side-nav"></div>
+    <div class="side-foot"><a href="../index.html" target="_blank" rel="noopener">View public website &rarr;</a></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false"><i data-lucide="menu" aria-hidden="true"></i></button>
+      <h1>Overview</h1>
+      <span class="spacer"></span>
+      <div class="profile">
+        <span class="avatar" id="profile-avatar" aria-hidden="true">A</span>
+        <div class="who"><b id="profile-name">Admin</b><span>Administrator</span></div>
+      </div>
+      <button class="btn btn-ghost btn-logout" type="button" data-logout aria-label="Log out"><i data-lucide="log-out" aria-hidden="true"></i><span>Log out</span></button>
+    </header>
+
+    <main class="content" id="main">
+      <section class="welcome">
+        <h2>Welcome back, <span id="welcome-name">Admin</span></h2>
+        <p>Here is a quick look at your school's website activity.</p>
+      </section>
+
+      <div class="alert no" id="stats-alert" role="alert" hidden></div>
+
+      <section class="stats" aria-label="School statistics">
+        <div class="stat-card"><span class="ico"><i data-lucide="users" aria-hidden="true"></i></span><div><div class="num skeleton" id="stat-students">00</div><div class="lbl">Students</div></div></div>
+        <div class="stat-card"><span class="ico"><i data-lucide="presentation" aria-hidden="true"></i></span><div><div class="num skeleton" id="stat-teachers">00</div><div class="lbl">Teachers</div></div></div>
+        <div class="stat-card"><span class="ico"><i data-lucide="file-pen" aria-hidden="true"></i></span><div><div class="num skeleton" id="stat-admissions">00</div><div class="lbl">Admission applications</div></div></div>
+        <div class="stat-card"><span class="ico"><i data-lucide="hourglass" aria-hidden="true"></i></span><div><div class="num skeleton" id="stat-pending">00</div><div class="lbl">Pending admissions</div></div></div>
+        <div class="stat-card"><span class="ico"><i data-lucide="newspaper" aria-hidden="true"></i></span><div><div class="num skeleton" id="stat-news">00</div><div class="lbl">Published news posts</div></div></div>
+        <div class="stat-card"><span class="ico"><i data-lucide="mail" aria-hidden="true"></i></span><div><div class="num skeleton" id="stat-messages">00</div><div class="lbl">Contact messages</div></div></div>
+      </section>
+
+      <div class="grid2">
+        <section class="panel"><h3>Your session</h3>
+          <p class="muted">You are signed in with admin access. Only verified admins can open this area, and the database enforces the same rule.</p></section>
+        <section class="panel"><h3>Coming next</h3>
+          <ul><li>Student, teacher and class management</li><li>Admission review and status updates</li><li>News, gallery, messages and school settings</li></ul></section>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/admin/nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="../assets/js/supabase.js"></script>
+<script src="../assets/js/auth.js"></script>
+<script src="../assets/js/admin/dashboard.js"></script>
+</body>
+</html>

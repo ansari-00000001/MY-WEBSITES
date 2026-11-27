@@ -1,0 +1,7 @@
+@media(max-width:960px){.g3,.g4{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:1.8rem}.gal{columns:2}
+.menu-btn{display:block}.nav{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;padding:0 4%;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:max-height .35s,opacity .25s,visibility .35s}
+.nav.open{max-height:90vh;opacity:1;visibility:visible;overflow:auto;padding:.8rem 4%}.nav a{padding:.8rem 1rem}.nav a.btn{margin:.5rem 0;justify-content:center}}
+@media(max-width:600px){.g2,.g3,.g4,.form{grid-template-columns:1fr}.g4.stats-g{grid-template-columns:repeat(2,1fr)}.gal{columns:1}.cta{padding:2rem 1.2rem}.topbar .hide-sm{display:none}.hero{min-height:78vh}}
+
+/* Fix: stop two-column image/text blocks from forcing sideways scrolling on small screens */
+.split>*{min-width:0}.split img{max-width:100%}

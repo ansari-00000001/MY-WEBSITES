@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>News and events | [School Name] Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<link rel="stylesheet" href="../assets/css/admin-tables.css">
+<link rel="stylesheet" href="../assets/css/admin-forms.css">
+</head>
+<body class="admin auth-loading" data-page="news">
+<div class="gate" id="gate" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span><p>Checking your access...</p></div>
+<noscript><p style="padding:2rem;text-align:center">JavaScript is required for the admin area.</p></noscript>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Admin navigation">
+    <a class="brand" href="dashboard.html"><span class="logo"><i data-lucide="graduation-cap" aria-hidden="true"></i></span>[School Name]</a>
+    <div id="side-nav"></div>
+    <div class="side-foot"><a href="../index.html" target="_blank" rel="noopener">View public website &rarr;</a></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false"><i data-lucide="menu" aria-hidden="true"></i></button>
+      <h1>News and events</h1>
+      <span class="spacer"></span>
+      <div class="profile">
+        <span class="avatar" id="profile-avatar" aria-hidden="true">A</span>
+        <div class="who"><b id="profile-name">Admin</b><span>Administrator</span></div>
+      </div>
+      <button class="btn btn-ghost btn-logout" type="button" data-logout aria-label="Log out"><i data-lucide="log-out" aria-hidden="true"></i><span>Log out</span></button>
+    </header>
+
+    <main class="content" id="main">
+      <div class="page-head row">
+        <div><h2>News and events</h2><p>Publish news and upcoming events for the school website.</p></div>
+        <button class="btn btn-primary" type="button" id="add-btn">+ Add news or event</button>
+      </div>
+
+      <form class="toolbar" id="filters" role="search" aria-label="Filter news and events">
+        <div class="tf grow"><label for="f-search">Search</label><input id="f-search" type="search" maxlength="60" placeholder="Search by title" autocomplete="off"></div>
+        <div class="tf"><label for="f-type">Type</label><select id="f-type"><option value="">All types</option><option value="news">News</option><option value="event">Events</option></select></div>
+        <div class="tf"><label for="f-status">Status</label><select id="f-status"><option value="">All</option><option value="published">Published</option><option value="draft">Draft</option></select></div>
+        <div class="tf" style="flex:0 0 auto"><button class="btn btn-ghost btn-sm" type="button" id="f-clear">Clear</button></div>
+      </form>
+
+      <div class="meta-row"><span id="count-text" aria-live="polite"></span></div>
+      <div class="table-wrap" id="table-wrap" aria-busy="true"></div>
+      <div class="pager" id="pager"></div>
+    </main>
+  </div>
+</div>
+
+<dialog class="modal" id="form-dialog" aria-labelledby="form-title">
+  <div class="modal-head"><h2 id="form-title">Add news or event</h2><button class="icon-btn" type="button" id="form-close" aria-label="Close form">&times;</button></div>
+  <div class="modal-body" id="form-body"></div>
+</dialog>
+
+<dialog class="modal" id="detail-dialog" aria-labelledby="detail-title">
+  <div class="modal-head"><h2 id="detail-title">Details</h2><button class="icon-btn" type="button" id="detail-close" aria-label="Close details">&times;</button></div>
+  <div class="modal-body" id="detail-body"></div>
+</dialog>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="../assets/js/admin/nav.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="../assets/js/supabase.js"></script>
+<script src="../assets/js/auth.js"></script>
+<script src="../assets/js/admin/common.js"></script>
+<script src="../assets/js/admin/crud.js"></script>
+<script src="../assets/js/admin/media.js"></script>
+<script src="../assets/js/admin/news.js"></script>
+</body>
+</html>
